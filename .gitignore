@@ -1,1 +1,7 @@
-
+*.exe
+*.obj
+*.o
+*.cubin
+*.ptx
+.vscode/
+.idea/
