@@ -97,3 +97,29 @@ Privatisation is particularly effective for skewed datasets where many threads a
 ## Author
 
 CUDA Histogram – Theme 3: Histogram using Atomics & Privatisation
+
+## 📸 Screenshots
+
+### GPU Information
+![GPU Information](screenshots/GPU_info.jpeg)
+
+### CUDA Version
+![CUDA Version](screenshots/CUDA_version.jpeg)
+
+### CUDA Diagnostic
+![CUDA Diagnostic](screenshots/Cuda_Diagnostic.jpeg)
+
+### Global Atomic Histogram
+![Global Atomic Histogram](screenshots/Global_atomic_Histogram.jpeg)
+
+### Privatised Histogram
+![Privatised Histogram](screenshots/Privatised_Histogram.jpeg)
+
+### Uniform Dataset Results
+![Uniform Results](screenshots/Uniform_Final_Results.jpeg)
+
+### Skewed Dataset
+![Skewed Data](screenshots/Skewed_data.jpeg)
+
+### Skewed Dataset Results
+![Skewed Results](screenshots/Skewed_Final_Results.jpeg)
